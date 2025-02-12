@@ -22,13 +22,15 @@ class Session {
 
     int execute() {
         switch (task) {
-            case ListFile: {
+            case Task.ListFile: {
                 return listFile(this.path);
             } break;
 
-            case ListDir: {
+            case Task.ListDir: {
                 return listDir(this.path);
             } break;
+
+            default: break;
         }
 
         return 0;
@@ -36,9 +38,9 @@ class Session {
 }
 
 int listFile(string file) {
-
+    return 0;    
 }
 
 int listDir(string dir) {
-
+    return 0;
 }
