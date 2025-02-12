@@ -11,6 +11,8 @@ temp:
 
 pre: temp
 	${cc} -c fsctl.d -of=temp/fsctl.o
+	${cc} -c include/fsctllib.d -of=temp/fsctllib.o
+
 
 build: pre target
-	${cc} temp/fsctl.o -of=target/fsctl
+	${cc} -of=target/fsctl temp/fsctl.o temp/fsctllib.o 
